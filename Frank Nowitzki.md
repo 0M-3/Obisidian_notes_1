@@ -1,0 +1,3 @@
+Frank used to be a SDE working on low-level programming problems. But the apocalypse took that from him. He's been without a job for more than a year at this point and prospects are looking bleaker by the day. On a fateful day an email from [[CognoSys Labs]] makes it to his inbox for a job posting he never applied for.
+
+Now, he's neck deep in various insectoids having to pull their guts out with knife made with their own chitin. He's a scavenger having to pick up the pieces of whatever nature throws at him. He wields a spear with the tip being the stinger from another insect.

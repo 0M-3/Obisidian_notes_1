@@ -1,0 +1,1 @@
+ B-team is shrouded in mystery. There are no names available for them as they are already dead by the time [[C-team]] is created. They were the team that were responsible for testing various approaches towards killing the initial waves of insectoids. There are rumors that they were killed due to the excessive experimentation on their bodies with insectoid parts.

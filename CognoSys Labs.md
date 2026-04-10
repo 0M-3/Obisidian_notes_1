@@ -1,0 +1,3 @@
+CognoSys Labs are a family company which has expanded in several business sectors. They began the initial business by working on rather simple pots and pans. They've not expanded into biotech, finance, manufacturing, semiconductors, military, etc. They also have now began gathering their own private armies with the blessing of many govts around the world to operate on their land to dispatch any [[Alien Lifeforms]] which may have escaped containment.
+
+At this point the company is controlled by a group of people only known as the [[Management]]. These group of mysterious individuals are responsible for globe spanning jurisdiction and impunity of the organization. 

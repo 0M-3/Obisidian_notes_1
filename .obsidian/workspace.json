@@ -1,0 +1,208 @@
+{
+  "main": {
+    "id": "e229f119c51f9a7f",
+    "type": "split",
+    "children": [
+      {
+        "id": "ce5e6c0512245d30",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ea10582cd98a0ef6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Synopsis.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Synopsis"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3774c38012883a2c",
+    "type": "split",
+    "children": [
+      {
+        "id": "1f7c01c3b6096910",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5ed59ffb6c039cea",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "byModifiedTime",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "65f8799cd0866e6b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "69e45f45513cbb14",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "94c5086b319dca2f",
+    "type": "split",
+    "children": [
+      {
+        "id": "c1f0f6ae31306437",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bf257df6ac2b8b5e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Designing Automated Systems in the Apocalypse.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": true,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Designing Automated Systems in the Apocalypse"
+            }
+          },
+          {
+            "id": "7c2ef80a5a58f425",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Designing Automated Systems in the Apocalypse.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Designing Automated Systems in the Apocalypse"
+            }
+          },
+          {
+            "id": "cbb3baccb557311a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "947574fcb5f17e16",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "7f5e1d4093103ecb",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Designing Automated Systems in the Apocalypse.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Designing Automated Systems in the Apocalypse"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "ea10582cd98a0ef6",
+  "lastOpenFiles": [
+    "Designing Automated Systems in the Apocalypse.md",
+    "Myron Hankivska.md",
+    "B-team.md",
+    "Alien Lifeforms.md",
+    "Marko Haller.md",
+    "CognoSys Labs.md",
+    "Prologue.md",
+    "Synopsis.md",
+    "2026-04-07.md",
+    "A-team.md",
+    "Frank Nowitzki.md",
+    "LitRPG elements.md",
+    "Project Force Majeure.md",
+    "C-team.md",
+    "Storybeats to hit.md",
+    "Book_cover5.png",
+    "alien lifeforms.md",
+    "create a link.md"
+  ]
+}

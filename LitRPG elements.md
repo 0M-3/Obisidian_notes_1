@@ -1,0 +1,3 @@
+I want there to be minimal but in-depth LitRPG elements available to [[Project Force Majeure]]. Here they will work with simple C-like scripts in which they can assign short term memory space to data and create files which will store their movements during an action. Furthermore, the more of these  files are created on a given action the better a program is capable of doing so.
+
+Finally, I want there to be a levelling element where by slaying certain monsters and extracting their organs can advance human biology by leaps and bounds. So C-team is tasked with creating 

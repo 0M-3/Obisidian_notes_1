@@ -1,0 +1,1 @@
+Marko is a Serbian veteran contracted to [[CognoSys Labs]] as a security officer who is a part of [[C-team]]. 

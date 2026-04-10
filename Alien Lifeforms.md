@@ -1,0 +1,1 @@
+The aliens insectoids have emerged from various sinkholes across the world. There are 3 known cites of these sinkholes. The site which concerns our heroes will be present in Oklahoma which is disguised as a stadium.

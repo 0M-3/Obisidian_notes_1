@@ -1,0 +1,16 @@
+- Lets start with the MC getting hired to write scripts for a C-like compiler.
+	- The MC here is [[Frank Nowitzki]].
+	- He is hired as an intern at [[CognoSys Labs]] which is multi-national company.
+	- Frank is made to sign several NDAs and is forced to go through certification for various security clearances.
+	- He is then assigned to [[Project Force Majeure]] which is the project with the highest attrition rates in the company.
+	- He has moved to the middle of nowhere for this project as it is one of the better paying intern positions.
+	- Finally, Frank is introduced as the first member of the C-team where he will be joined by other interns to compete with the other two teams which are already working to create automated systems to pilot humans.
+- Then we can start laying out the background like the MC being employed by a shady megacorporation which is hand in glove with the govt in developing a new piece of software to automate the work done by most humans.
+	- We'll slowly reveal that for the outside world [[Frank Nowitzki]] is dead.
+	- We'll also reveal that [[Frank Nowitzki]]'s family has been getting life insurance payouts instead of his salary while his day-to-day expenses are covered by the internal corporate currency.
+- Finally, we can reveal that there is an ship full of aliens approaching earth looking to destroy the world and the MC has to create programs so that all tasks in the upcoming apocalypse can be automated.
+	- Here we can start with the [[LitRPG elements]].
+	- Due to the incoming alien threat the govt has been forced to fast track [[Project Force Majeure]] the [[A-team]] has already created an API which interfaces with the body of a person.
+	- [[C-team]] has been tasked with creating a library of tasks and actions which will be required in an alien invasion/apocalypse  with which [[A-team]] can then begin programming scripts to create automated humans.
+- So a large group of multi-national employees are dropped into a space imitating the future of warfare where these people will work to encode the tasks and actions they've accomplished into scripts.
+- They are tasked with creating a LitRPG system layer for the people who will come after them and help create a library of tasks which each person can then go forth to accomplish.
